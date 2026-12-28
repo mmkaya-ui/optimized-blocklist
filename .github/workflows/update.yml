@@ -1,7 +1,7 @@
 name: Update lists
 on:
   schedule:
-    - cron: "23 3 * * 1" # Mondays, 03:23 UTC
+    - cron: "37 2 * * *" # every night, 02:37 UTC; the newest ranking comes out around 01:00
   workflow_dispatch: # the "Run workflow" button
   push:
     paths: [build.py, .github/workflows/update.yml]

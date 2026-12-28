@@ -1,25 +1,25 @@
 # Optimized DNS blocklists
 
-**A tenth of the entries, almost the same blocking.** Big blocklists carry hundreds of thousands of names that
+**An eighth of the entries, almost the same blocking.** Big blocklists carry hundreds of thousands of names that
 hardly anyone ever looks up. These are three of [HaGeZi's lists](https://github.com/hagezi/dns-blocklists), cut
-down every week to the entries that block something people really look up or visit.
+down every night to the entries that block something people really look up or visit.
 
 | | Full lists | Optimized |
 |---|--:|--:|
-| Ads and trackers (Pro++) | 280,041 | **31,838** |
-| Adult sites (NSFW) | 314,143 | **30,269** |
-| Gambling (Mini) | 72,193 | **7,773** |
-| **All in one file** | 666,377 | **69,077** |
-| Lookups still caught | 100% | **97–99.6%** |
+| Ads and trackers (Pro++) | 280,041 | **39,893** |
+| Adult sites (NSFW) | 314,143 | **33,235** |
+| Gambling (Mini) | 72,193 | **7,911** |
+| **All in one file** | 666,377 | **80,169** |
+| Lookups still caught | 100% | **98–99.7%** |
 
-Sizes of 28 December 2026. This week's: [STATS.md](STATS.md).
+Sizes of 28 December 2026. Today's: [STATS.md](STATS.md).
 
 ## Why use it
 
 - **Less memory, faster start.** Made for routers such as the GL.iNet Flint 2 with AdGuard Home, where
   every entry is held in memory and is read again at each start and update.
-- **Smaller downloads.** 1.4 MB instead of three big files.
-- **Measured, not guessed.** Each week's lists are tested against rankings that were not used to make them.
+- **Smaller downloads.** 1.6 MB instead of three big files.
+- **Measured, not guessed.** Each night's lists are tested against rankings that were not used to make them.
 - **Hidden trackers are kept.** Some trackers hide behind a name of the website itself. No ranking shows
   them, so they are kept by a list from AdGuard.
 - **Updates itself**, in the open: one short [Python file](build.py) and a [GitHub Action](.github/workflows/update.yml).
@@ -36,13 +36,13 @@ Then turn off the big lists that it replaces. To switch the topics one by one, a
     https://raw.githubusercontent.com/mmkaya-ui/optimized-blocklist/main/lists/nsfw.txt
     https://raw.githubusercontent.com/mmkaya-ui/optimized-blocklist/main/lists/gambling-mini.txt
 
-AdGuard Home fetches changes by itself: **Settings → General settings → Filters update interval**. Pi-hole
+AdGuard Home fetches changes by itself: **Settings → General settings → Filters update interval**, 24 hours is a good choice. Pi-hole
 (version 6 or 5.16 and later), AdGuard and uBlock Origin read the same files.
 
 ## What it does not do
 
 **Rarely visited sites get through.** An entry is left out if no popular name matches it. The figures above are
-weighted by popularity; counted by name, 91–98% of the popular names are caught. If a child must not reach
+weighted by popularity; counted by name, 91–99% of the popular names are caught. If a child must not reach
 *any* adult site, keep the full NSFW list, or use a family DNS server such as Cloudflare's `1.1.1.3` upstream.
 
 It is no protection against malware either: harmful sites are new and rarely visited. Use HaGeZi's
@@ -56,17 +56,17 @@ and the past 12 months. Measured in the same way on 28 December 2026:
 | | Entries | Lookups caught | Visits caught |
 |---|--:|--:|--:|
 | Pro++ | 280,041 | 100% | 100% |
-| HaGeZi's Pro++ Mini | 133,646 | 99.9% | 99.9% |
-| Pro++ here | 31,838 | 99.6% | 99.2% |
+| HaGeZi's Pro++ Mini | 133,646 | 99.8% | 99.9% |
+| Pro++ here | 39,893 | 99.7% | 99.3% |
 
-If your device has memory to spare, HaGeZi's Mini is the more thorough choice, and it is updated daily. Use
+If your device has memory to spare, HaGeZi's Mini is the more thorough choice. Use
 this one if size matters more, or for the NSFW list, which has no Mini version.
 
 ## How it works
 
-Every Monday the Action downloads the full lists and keeps the entries that match
+Every night at 02:37 UTC the Action downloads the full lists and keeps the entries that match
 
-- the names looked up most: Cisco Umbrella top 1 million, five days out of the past four weeks,
+- the names looked up most: Cisco Umbrella top 1 million, all of the past 28 days,
 - the sites visited most: Chrome's top 1 million websites, the past three months,
 - known trackers that hide behind a website's own name: AdGuard's cname-trackers.
 

@@ -2,7 +2,7 @@
 """Cuts big DNS blocklists down to the entries that block something in practice.
 
 An entry stays if it blocks at least one name that people really look up or visit:
-  - Cisco Umbrella top 1 million: the names looked up most, from five days of the past four weeks
+  - Cisco Umbrella top 1 million: the names looked up most, on any of the past 28 days
   - Chrome's top 1 million websites (CrUX): the sites visited most, from the past three months
   - AdGuard's list of trackers that hide behind a name of the website itself: nobody looks these up
     directly, so no ranking shows them, but AdGuard Home finds them in the answer
@@ -10,7 +10,7 @@ Everything else in the big lists is left out. Needs only Python; writes lists/*.
 
 Copyright 2026 mmkaya-ui. GPL-3.0, with credit required: see NOTICE.md.
 """
-import datetime, gzip, io, os, sys, time, urllib.error, urllib.request, zipfile
+import concurrent.futures, datetime, gzip, io, os, sys, time, urllib.error, urllib.request, zipfile
 
 HAGEZI = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/"
 UMBRELLA = "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-{}.csv.zip"
@@ -77,8 +77,10 @@ def newest(found, what, need):
 
 def rankings():
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    # today's file may not be out yet
-    days = newest((umbrella(today - datetime.timedelta(days=d)) for d in (1, 8, 15, 22, 29)), "Umbrella", 2)
+    # Umbrella publishes two days late. Every day counts, not a sample: otherwise names that are looked
+    # up only on some days would be blocked one night and let through the next.
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        days = newest(pool.map(umbrella, (today - datetime.timedelta(days=d) for d in range(1, 31))), "Umbrella", 14)[:28]
     months, m = [], today.replace(day=1)
     for _ in range(4):
         months.append(f"{m:%Y%m}")
@@ -117,7 +119,7 @@ def write(name, title, domains, sources):
     with open(path, "w") as f:
         f.write(f"! Title: {title} Optimized\n")
         f.write("! Description: Only the entries that block something people really look up.\n")
-        f.write("! Expires: 7 days\n! License: GPL-3.0, credit required, see NOTICE.md\n")
+        f.write("! Expires: 1 day\n! License: GPL-3.0, credit required, see NOTICE.md\n")
         f.write(f"! Homepage: {HOME}\n! Selection: mmkaya-ui. Entries: HaGeZi, https://github.com/hagezi/dns-blocklists\n")
         f.write(f"! Last modified: {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC\n")
         for s in sources:
@@ -136,8 +138,8 @@ def main():
         full = {l for l in lines if l and not l.startswith("#") and "." in l}
         if len(full) < 1000:
             sys.exit(f"{url} has only {len(full)} entries")
-        # judged by the newest rankings with a list that was made without them
-        trial = pick(full, days[1:] + months[1:], cloaked)
+        # judged by the newest rankings with a list that was made without them, nor the week before them
+        trial = pick(full, days[7:] + months[1:], cloaked)
         rows.append((title, len(full), caught(full, trial, days[0]), caught(full, trial, months[0])))
         small = pick(full, days + months, cloaked)
         results.append((name, title, small, [url]))
@@ -154,7 +156,7 @@ def main():
             f.write(f"| {title} | {n:,} | {len(small):,} | {len(small)/n:.0%} | {u:.1%} | {c:.1%} |\n")
         f.write(f"| **All in one** | {total:,} | {len(everything):,} | {len(everything)/total:.0%} | | |\n\n")
         f.write("Caught: of the popular names that the full list blocks, weighted by popularity, the part that the\n"
-                "optimized list blocks too. Measured with the newest rankings, on lists made without them.\n")
+                "optimized list blocks too. Measured with the newest rankings, on lists made without the newest week or month.\n")
     print(open(os.path.join(os.path.dirname(OUT), "STATS.md")).read())
 
 
