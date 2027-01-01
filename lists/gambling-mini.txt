@@ -4,9 +4,9 @@
 ! License: GPL-3.0, credit required, see NOTICE.md
 ! Homepage: https://github.com/mmkaya-ui/optimized-blocklist
 ! Selection: mmkaya-ui. Entries: HaGeZi, https://github.com/hagezi/dns-blocklists
-! Last modified: 2026-12-30 09:49 UTC
+! Last modified: 2027-01-01 10:09 UTC
 ! Cut from: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.mini-onlydomains.txt
-! Number of entries: 7884
+! Number of entries: 7723
 ||001win8.com^
 ||003p6.com^
 ||0066bet.com^
@@ -40,6 +40,7 @@
 ||10d.bet^
 ||10pariuri.ro^
 ||11029984.com^
+||110win.com^
 ||111a01.com^
 ||111hb88.com^
 ||1122344.com^
@@ -143,7 +144,6 @@
 ||1redbet68.com^
 ||1royspins1.com^
 ||1wagwh.com^
-||1win-argentine-casino.com^
 ||1win-sports-india.co^
 ||1win.ci^
 ||1win.com^
@@ -154,7 +154,6 @@
 ||1win.pro^
 ||1winn-ve.com^
 ||1winoficial.com.co^
-||1wins-official-india.click^
 ||1wins.in^
 ||1woyjr.life^
 ||1wtklr.life^
@@ -236,7 +235,6 @@
 ||1xlite-67105.com^
 ||1xlite-69945.com^
 ||1xlite-77115.top^
-||1xlite-78173.com^
 ||1xlite-78234.com^
 ||1xlite-80041.com^
 ||1xlite-82241929.com^
@@ -475,6 +473,8 @@
 ||460.com^
 ||46merryph.vip^
 ||46ninecasino58.com^
+||470bet10.com^
+||470bet11.com^
 ||47win555.com^
 ||48corgibet76.com^
 ||48fu3uu8.com^
@@ -587,8 +587,8 @@
 ||5853c.com^
 ||585bet.net^
 ||585bet.win^
-||588brionis7.casino^
 ||5956fx.com^
+||5956ka.com^
 ||5977app.com^
 ||59c.vip^
 ||5a8qhzkw.com^
@@ -794,7 +794,6 @@
 ||788u.tv^
 ||788unavi.com^
 ||7893236.com^
-||78978911.vip^
 ||789bet-2026.art^
 ||789bet-chinhthuc.art^
 ||789bet-chinhthuc.fit^
@@ -809,7 +808,6 @@
 ||789bet2026.blog^
 ||789bingo.com^
 ||789club.compare^
-||789club.spa^
 ||789g8.dev^
 ||789games.com^
 ||789win-kiemtralink.com^
@@ -851,7 +849,6 @@
 ||79g002.com^
 ||79h79h.com^
 ||79k0.com^
-||79king1.com^
 ||79king4.com^
 ||79sodo.com^
 ||79vip79vip.com^
@@ -863,6 +860,8 @@
 ||7d5et0l.com^
 ||7dak.plus^
 ||7dak5.best^
+||7dakalkan.info^
+||7dakdart.info^
 ||7dakdgb26.info^
 ||7dakdgb261.info^
 ||7dakdgb26113.info^
@@ -887,7 +886,6 @@
 ||7dakdgb26160.info^
 ||7dakdgb26167.info^
 ||7dakdgb2618.info^
-||7dakdgb262.info^
 ||7dakdgb2622.info^
 ||7dakdgb2626.info^
 ||7dakdgb2628.info^
@@ -918,6 +916,9 @@
 ||7dakdgb2689.info^
 ||7dakdgb269.info^
 ||7dakdgb2693.info^
+||7dakgard.info^
+||7dakkosta.com^
+||7daksongul.info^
 ||7daysperformance.co.uk^
 ||7fh62dyw.com^
 ||7game.asia^
@@ -1071,9 +1072,7 @@
 ||8dwk36p.com^
 ||8k8.bet^
 ||8k811.com^
-||8k8146o.top^
 ||8k8app1.com^
-||8k8app11.com^
 ||8k8app4.com^
 ||8k8o.com^
 ||8mbets.co^
@@ -1110,7 +1109,6 @@
 ||94ninecasino55.com^
 ||9552bet.com^
 ||9571666.com^
-||957bet8.com^
 ||95r.vip^
 ||9637d.com^
 ||96mya.com^
@@ -1151,9 +1149,6 @@
 ||99xo4.com^
 ||9awin.ph^
 ||9bet.build^
-||9bet.estate^
-||9bet.financial^
-||9bet.navy^
 ||9bet.stream^
 ||9bet11.com^
 ||9bet33.com^
@@ -1174,6 +1169,7 @@
 ||a-b-3-d.com^
 ||a-b-c-8.com^
 ||a-h-0-y.com^
+||a-s-q-6.com^
 ||a-t-2-f.com^
 ||a188.ai^
 ||a188.ltd^
@@ -1302,13 +1298,11 @@
 ||allpanelexch.com^
 ||allslotscasino.com^
 ||allslotsonline.casino^
-||allslotsonlinecasino.org^
 ||allsport365.com^
 ||allstars.bet^
 ||allstarslots.com^
 ||allwagers247.com^
 ||allwinbet.bet^
-||allwyn.cy^
 ||allwyn.cz^
 ||allwyn.gr^
 ||alo789ba.com^
@@ -1318,7 +1312,6 @@
 ||alt10betspin138.online^
 ||altaficha.com^
 ||amarkets.com^
-||amazing-betting-uk.com^
 ||amazonslots.com^
 ||ambassadoribet.com^
 ||amcleanbookmakers.com^
@@ -1362,6 +1355,7 @@
 ||apelbet-daftar.com^
 ||api-ugaming.com^
 ||api66login.com^
+||apigacor88bocor.com^
 ||apigacor88cepat.com^
 ||apigacor88cfd.com^
 ||apigacor88je.com^
@@ -1373,7 +1367,6 @@
 ||apigacor88vc.com^
 ||apigacor88xo.com^
 ||apollogames.cz^
-||apolloslots.com^
 ||aposta.la^
 ||apostaganha.com^
 ||app-76p.com^
@@ -1392,7 +1385,6 @@
 ||apuesto.com^
 ||apwin.com^
 ||ar2-17cc16f607a34317.com^
-||arbitragecalc.com^
 ||arbusers.com^
 ||arcade.online^
 ||ardpros.com^
@@ -1445,7 +1437,6 @@
 ||autoslot88-asia.org^
 ||auwin9.com^
 ||avantgardecasino.com^
-||aviator-game-win-1000000.best^
 ||aviator96.com^
 ||axpgommqhb.com^
 ||ay267.com^
@@ -1455,6 +1446,7 @@
 ||ayo008.com^
 ||ayobet-vip.sbs^
 ||ayomain222.com^
+||aypiaigetwey.gwbizquenab.com^
 ||ayuslot-fast.com^
 ||ayuslot-fix.com^
 ||ayuslot-jepe.com^
@@ -1481,7 +1473,6 @@
 ||babawildslots.com^
 ||babu88.net^
 ||babu88bd.com^
-||babu88p.com^
 ||bacanaplay.pt^
 ||bacc1688.com^
 ||back-terongbet.lol^
@@ -1501,7 +1492,6 @@
 ||baltbet.ru^
 ||bananalotto.fr^
 ||bananzia777.com^
-||bandar-slot-indonesia.com^
 ||bandar-slot855.com^
 ||bandar-slot88.com^
 ||bandit.camp^
@@ -1531,8 +1521,6 @@
 ||bbuz1kgs.com^
 ||bbvv4.com^
 ||bbyy1188.com^
-||bc-game-casino.plus^
-||bc.ai^
 ||bc.app^
 ||bc.casino^
 ||bc.co^
@@ -1570,7 +1558,6 @@
 ||becasino.be^
 ||bedegaming.com^
 ||beef.casino^
-||beer555.com^
 ||beer777.com^
 ||beer789.com^
 ||belbet.by^
@@ -1581,7 +1568,6 @@
 ||bento123gelas.com^
 ||bento123kaca.com^
 ||bento123kionghi.com^
-||bento123meja.com^
 ||bento123off.com^
 ||bento123panjat.com^
 ||bento123rtp1.info^
@@ -1592,11 +1578,10 @@
 ||bersatu88.com^
 ||beruntunglebihterus.com^
 ||best-bet.asia^
-||best-neosurf-casinos.click^
 ||best-non-gamstop-casinos.net^
 ||best-non-gamstop-casinos.org^
-||best-online-casino-australia.site^
 ||best-tip1x2.com^
+||best-uk-non-gamstop-casinos.net^
 ||best365online.com^
 ||bestbet.bet^
 ||bestcasinosnotongamstopukbonus.net^
@@ -1624,7 +1609,6 @@
 ||bet-winners.online^
 ||bet-x.cz^
 ||bet-x99.com^
-||bet.app^
 ||bet.ar^
 ||bet.bg^
 ||bet.br^
@@ -1706,7 +1690,6 @@
 ||betan-evento-games.shop^
 ||betan-evento-jogos.shop^
 ||betando.co^
-||betandplay.com^
 ||betandyou.cd^
 ||betandyou.com^
 ||betandyouaffiliates.com^
@@ -1731,7 +1714,6 @@
 ||betaya-br.bet^
 ||betaya-br.com^
 ||betaya.bet^
-||betbaba.ng^
 ||betbanks.com^
 ||betbb.com^
 ||betbeast.com^
@@ -1789,14 +1771,13 @@
 ||betfiery7.com^
 ||betfinal.com^
 ||betfine24.com^
-||betfirst.be^
-||betfirstcasino.be^
 ||betflag.it^
 ||betflik-4u9.com^
 ||betflik-4uv1.com^
 ||betflix-casino.online^
 ||betflix-slot5.us^
 ||betflix-tokyo2.com^
+||betfoot.com^
 ||betforward.com^
 ||betfox.com.gh^
 ||betfred.co.za^
@@ -1854,7 +1835,6 @@
 ||betmaster.co.mz^
 ||betmaster.com^
 ||betmaster.com.mx^
-||betmaster.eu^
 ||betmaster.ie^
 ||betmaster.pe^
 ||betmatch-hu.pro^
@@ -1873,7 +1853,6 @@
 ||betnation.nl^
 ||betnatno-br.com^
 ||betninja.com^
-||betnova.ca^
 ||betnow.eu^
 ||betntno-br.com^
 ||betnto-br.com^
@@ -1921,7 +1900,6 @@
 ||betpkr8.vip^
 ||betplay.com.co^
 ||betplay.io^
-||betplays.com^
 ||betpoint.it^
 ||betportal.org.in^
 ||betportal6971.com^
@@ -1950,7 +1928,6 @@
 ||betsdobraspot.com^
 ||betseller.win^
 ||betshezi.com^
-||betsidney121.com^
 ||betsio.com^
 ||betskairoio.com^
 ||betskantafox.com^
@@ -2025,7 +2002,6 @@
 ||betway.mw^
 ||betway.mx^
 ||betwayafrica.com^
-||betwayappza.onelink.me^
 ||betwaymozambique.co.mz^
 ||betwaysa.org^
 ||betwayscores.com^
@@ -2082,6 +2058,7 @@
 ||bigwins.com.gh^
 ||bila2cuci.homes^
 ||bilbet.com^
+||bilion.ro^
 ||billybets-8826.com^
 ||bilyoner.com^
 ||bimabet-gaming.com^
@@ -2128,6 +2105,10 @@
 ||bk88promax.com^
 ||bk8dc.com^
 ||bk8gg.app^
+||bk8idcus3.com^
+||bk8idftr7.com^
+||bk8idset5.com^
+||bk8idset8.com^
 ||bk8kit.com^
 ||bk8masd.com^
 ||bk8rpcuan.com^
@@ -2158,7 +2139,6 @@
 ||blockbet.gg^
 ||blog.ufaclub8.com^
 ||bloodycase.com^
-||bluffbet.com^
 ||bmwee.com^
 ||bng33.com^
 ||boa777.com^
@@ -2169,7 +2149,6 @@
 ||bolabet.co.zm^
 ||boltbet.com.gh^
 ||bom88.finance^
-||bom88.trading^
 ||bong88.com^
 ||bongdanet.co^
 ||bongobongo.ke^
@@ -2188,6 +2167,7 @@
 ||booi.com^
 ||bookies.com^
 ||bookiesbonuses.com^
+||bookkoob.co.uk^
 ||bookmaker-expert.com^
 ||bookmaker-ratings.bg^
 ||bookmaker-ratings.kz^
@@ -2230,7 +2210,6 @@
 ||brabetxl4oq.com^
 ||brandaktuell.at^
 ||branded-merchandise.com^
-||brapub.com^
 ||brarr.bet^
 ||brasil777.com^
 ||bravg.com^
@@ -2309,6 +2288,7 @@
 ||c-0-q-m.com^
 ||c-2-a-v.com^
 ||c-h-9-r.com^
+||c-j-d-6.com^
 ||c-r-3-b.com^
 ||c-y-1-l.com^
 ||c1687.co^
@@ -2353,13 +2333,11 @@
 ||captainjackcasino.com^
 ||captainsbet.com^
 ||cardcrush.com^
-||cardmates.net^
 ||cardmates.ua^
 ||cardwin.sk^
 ||caribpjs777.site^
 ||carousel.be^
 ||carousel.co.za^
-||carpatic.co^
 ||carrerasamericanas.xyz^
 ||casagrandebets.com^
 ||casapariurilor.ro^
@@ -2374,7 +2352,6 @@
 ||cashed-2956.com^
 ||cashmachine777.com^
 ||cashoomo.com^
-||cashpoint.dk^
 ||cashpot.ro^
 ||cashwave.com^
 ||cashweb.nl^
@@ -2390,10 +2367,8 @@
 ||casino-magic.be^
 ||casino-official.bar^
 ||casino-online-hy.site^
-||casino-pa-nett-norge.com^
 ||casino-playfortuna.xyz^
 ||casino-playfortunah9loga2c4z.com^
-||casino-rocket.vip^
 ||casino-roll.com^
 ||casino-slot7.net^
 ||casino-winnita.com^
@@ -2476,7 +2451,6 @@
 ||casinomodule.com^
 ||casinonano.com^
 ||casinonanovip.com^
-||casinoniagara.com^
 ||casinonieuws.nl^
 ||casinonight.com^
 ||casinoofgold.com^
@@ -2491,10 +2465,8 @@
 ||casinoportugal.pt^
 ||casinos.at^
 ||casinos.com^
-||casinosavenue.com^
 ||casinosbarriere.com^
 ||casinoscores.com^
-||casinosecrets.lol^
 ||casinospotfr.com^
 ||casinostars.io^
 ||casinostat.org^
@@ -2511,7 +2483,6 @@
 ||casinozeta.click^
 ||casinozeta34.com^
 ||casinozeta40.com^
-||casinozeus.ink^
 ||casinozeus1.plus^
 ||casinozeus40.com^
 ||casongo.com^
@@ -2527,9 +2498,7 @@
 ||cazino.ro^
 ||cbet.lt^
 ||cbldc.io^
-||cccbet.com^
 ||cczz999.com^
-||cdn.lfastcdn.com^
 ||cdn.pokerstarsnetwork.com^
 ||cdnbbb.net^
 ||cdnbf.net^
@@ -2563,7 +2532,6 @@
 ||cheer58.com^
 ||cherry.com^
 ||cherryspins.com^
-||chexx.bet^
 ||chezacash.com^
 ||chicken.gg^
 ||chipnwin.com^
@@ -2635,7 +2603,6 @@
 ||cointiply.com^
 ||coinz.us^
 ||coldbetpl1e.com^
-||colegioherbartjf.com^
 ||coloradolottery.com^
 ||colossalbet.com.au^
 ||combowin.fun^
@@ -2649,7 +2616,9 @@
 ||conticazino.ro^
 ||coolbet.com^
 ||coolbet.pe^
+||coolcasino.ro^
 ||coolcat-casino.com^
+||copybet.com^
 ||copybet.com.cy^
 ||coral.co.uk^
 ||coral.co.uk.cdn.cloudflare.net^
@@ -2705,7 +2674,6 @@
 ||csgoluck.com^
 ||csgopositive.com^
 ||csgoroll.com^
-||csgoroll.gg^
 ||cuantoacuanto.com^
 ||cuci22.com^
 ||cuntspin.net^
@@ -2765,7 +2733,6 @@
 ||daga88z.net^
 ||dailyforex.com^
 ||damacai.com.my^
-||damaiselaluhadir.com^
 ||damedasu.net^
 ||danskespil.dk^
 ||danweicanting.com^
@@ -2813,7 +2780,6 @@
 ||debet.systems^
 ||decisiondeskhq.com^
 ||decode.casino^
-||dedebet344.com^
 ||dedebet346.com^
 ||dedebet347.com^
 ||dedebet348.com^
@@ -2894,6 +2860,7 @@
 ||doublestar.sk^
 ||doubleucasino.com^
 ||download1xbet.com^
+||downlucky700.sp-slots1.com^
 ||doxxbet.com.lr^
 ||doxxbet.sk^
 ||dplm6r712yjn.cloudfront.net^
@@ -2909,7 +2876,6 @@
 ||dream11.com^
 ||dreambigdraws.com^
 ||dreamcargiveaways.co.uk^
-||dreamjackpot.com^
 ||dreamjili.app^
 ||dreamroyale.com^
 ||dreamvegas.com^
@@ -2919,10 +2885,8 @@
 ||drip.casino^
 ||drueckglueck.de^
 ||du389v888k.com^
-||du88.chat^
 ||du88.coupons^
 ||du88.gallery^
-||du88.love^
 ||duangpang168.com^
 ||dubaislot-log.com^
 ||dubaislot-ok.com^
@@ -2942,6 +2906,7 @@
 ||dx9j1k3.com^
 ||dymbrefnhhmcg.cloudfront.net^
 ||dynara3.com^
+||e-7-m-q.com^
 ||e-f-y-4.com^
 ||e-s-2-z.com^
 ||e-stave.com^
@@ -2983,11 +2948,8 @@
 ||efortuna.pl^
 ||efortuna.ro^
 ||eg-1xbet.com^
-||egame99.club^
-||egamescasino.ph^
 ||egcvi.com^
 ||egt-digital.com^
-||einfachnurzocken.com^
 ||eiu7609j.com^
 ||elbet.com^
 ||elbetaso.com^
@@ -3022,6 +2984,7 @@
 ||entaingroup.com^
 ||epicbet.com^
 ||epicbet1.io^
+||epicludo.com^
 ||epicsweep.us^
 ||eplay24.it^
 ||equidia.fr^
@@ -3096,7 +3059,6 @@
 ||fabet.kitchen^
 ||fabulousbingo.co.uk^
 ||facilitobet.com^
-||fair-go-casino.website^
 ||fairgocasino.com^
 ||fairgocasino5.com^
 ||fairpari.com^
@@ -3119,12 +3081,8 @@
 ||fapl.ru^
 ||farmskins.com^
 ||faro-casino311.com^
-||fast-payout-casino.org^
-||fast-withdrawal-casino-ca.sbs^
-||fast-withdrawal-casino-canada.com^
 ||fastbet.it^
 ||fastcas.games^
-||fastest-withdrawal-online-casino-canada.com^
 ||fastslots.com^
 ||fatbet.vip^
 ||favbet.hr^
@@ -3162,7 +3120,6 @@
 ||firevegas.com^
 ||first.ua^
 ||firstbet.co.za^
-||firstcasino.top^
 ||firulabets.site^
 ||fishsticksgames.com^
 ||fitzdares.com^
@@ -3185,6 +3142,7 @@
 ||flush.com^
 ||flutter.com^
 ||fly-bet04.club^
+||fly88xinchao.com^
 ||fmplay247.club^
 ||fogo777.dev^
 ||fon.bet^
@@ -3212,7 +3170,6 @@
 ||fortunegames.com^
 ||fortunejack.com^
 ||fortuneox.com^
-||fortuneplay.com^
 ||fortunesultimateslots.com^
 ||fortunewheelz.com^
 ||fortunewins.com^
@@ -3225,7 +3182,6 @@
 ||forzza99.com^
 ||fourwindscasino.com^
 ||foxbet.gr^
-||foxslots.com^
 ||foxybingo.com^
 ||fpqb5k1w.com^
 ||france-abonnements.fr^
@@ -3263,6 +3219,7 @@
 ||funalomax.com^
 ||funbet365.net^
 ||funinexchange360.com^
+||funky-tents.co.uk^
 ||funrize.com^
 ||funzcity.com^
 ||funzpoints.com^
@@ -3270,7 +3227,6 @@
 ||fut365.io^
 ||futbosbonnueng.com^
 ||futvale.com^
-||fuwin.com^
 ||fvip.me^
 ||fw33sg.com^
 ||fx27v9c.com^
@@ -3384,7 +3340,6 @@
 ||garuda4d4.com^
 ||garuda4d5.com^
 ||garuda4d6.lol^
-||garuda4damp10.shop^
 ||garuda4damp11.shop^
 ||garuda4dx100.com^
 ||garuda4dx110.com^
@@ -3422,7 +3377,6 @@
 ||gg.bet^
 ||gg257.bet^
 ||gg265.bet^
-||gg305.bet^
 ||gg325.bet^
 ||gg4500.bet^
 ||gg666gg666.com^
@@ -3443,7 +3397,6 @@
 ||ggpanalo.com^
 ||ggpoker.ca^
 ||ggpoker.com^
-||ggpoker.ph^
 ||ggpokerbr01.net^
 ||ggprime.ph^
 ||ggslot.fun^
@@ -3484,7 +3437,6 @@
 ||goated.com^
 ||goatspins.com^
 ||goawin.com^
-||gobet.win^
 ||god55.tv^
 ||god55.win^
 ||godagree.com^
@@ -3497,7 +3449,6 @@
 ||gogocasino.com^
 ||gogogoldwin.com^
 ||gogoroyal.com^
-||goinbet.com^
 ||gojicasino.com^
 ||goldbet.it^
 ||goldbets.games^
@@ -3518,9 +3469,9 @@
 ||goldenvegas-casino.be^
 ||goldenvegas.be^
 ||goldfishslots.com^
+||goldwin.com^
 ||golisimo-9303.com^
 ||golixslotsmax.com^
-||goluckytreasure.com^
 ||goodvibescasino.com^
 ||goodwin.am^
 ||google.688v.plus^
@@ -3540,13 +3491,13 @@
 ||granawin-win.com^
 ||granawin.com^
 ||grand.gs^
+||grandbet88jatim.com^
 ||grandbet88kabutasap.com^
 ||grandbet88kalsel.com^
 ||grandbet88kalteng.com^
-||grandbet88kaltim.com^
-||grandbet88kalut.com^
 ||grandbet88ntt.com^
 ||grandbet88prism.site^
+||grandbet88rtp.com^
 ||grandbet88sulsel.com^
 ||grandbet88sulteng.com^
 ||grandbeton.com.ua^
@@ -3555,7 +3506,6 @@
 ||grandevegascasino.com^
 ||grandivy.com^
 ||grandmondial.casino^
-||grandpashabet9097.com^
 ||grandrush.com^
 ||grandwin.cz^
 ||grandzbet1.com^
@@ -3585,7 +3535,6 @@
 ||gtwin.com^
 ||gtwin45.com^
 ||guacharoactivo.com.ve^
-||guenther.de^
 ||guineegames.com^
 ||guj247.com^
 ||gunlakecasino.com^
@@ -3647,7 +3596,6 @@
 ||hellpartners.com^
 ||hellspin-x.com^
 ||hellspin.com^
-||hellspin139.com^
 ||hellspin222.com^
 ||hellspin71.com^
 ||helpslot.win^
@@ -3681,7 +3629,6 @@
 ||hitbet-pro.icu^
 ||hitclub.durban^
 ||hitclub.guitars^
-||hititbet.com^
 ||hj97h.com^
 ||hljwfsk.com^
 ||hokislot365-aman.site^
@@ -3735,6 +3682,7 @@
 ||hypekasino.com^
 ||i0o1zz.com^
 ||i2.vlstorage.com^
+||i2223.com^
 ||i2w3r7.com^
 ||i4e4zz.com^
 ||i9bet150.com^
@@ -3749,14 +3697,12 @@
 ||ichancy.com^
 ||iclub365au.com^
 ||id-1xbet-mobile.com^
-||idnplaypokerr.net^
 ||iforbet.pl^
 ||ifortuna.cz^
 ||ifortuna.sk^
 ||igamingbrazil.com^
 ||igleaming.com^
 ||ignitioncasino.eu^
-||ignitioncasino.ooo^
 ||ignitioncasino.uno^
 ||ii87d3.com^
 ||ilbetcasinoamp.com^
@@ -3775,6 +3721,7 @@
 ||images.9734232.com^
 ||images.b51613.com^
 ||images.b728484.com^
+||imajbet1522.com^
 ||imbaslot-cs.xyz^
 ||imbaslot-maron.com^
 ||imbaslot-push.com^
@@ -3809,13 +3756,10 @@
 ||inetbet.com^
 ||infobetting.com^
 ||inh.gob.ve^
-||inibpjs777.click^
 ||inigopalwin-7.xyz^
 ||inkabet.pe^
 ||inplay.ph^
-||insbet.com^
 ||instamatch24.com^
-||instantcasino.com^
 ||intellectbet.com^
 ||intensityaus.com^
 ||interbet.co.za^
@@ -3834,6 +3778,8 @@
 ||iplwin.net^
 ||iplwin7.com^
 ||iplwin8.com^
+||ipv4.aipytreck.com^
+||ipv6.aipytreck.com^
 ||iq-option.com^
 ||iqbroker.co^
 ||iqbroker.com^
@@ -3919,15 +3865,12 @@
 ||jacksclub.io^
 ||jackspay.ag^
 ||jacktop.win^
-||jadipintardibpjs777.ink^
 ||jagoan86winwiner.com^
 ||jagoledak-tu.com^
-||jagoledakhoki.com^
 ||jagoledakhoki.net^
 ||jaguarwin69-superasli2.com^
 ||jaiho777.com^
 ||jajanwin-ms10.com^
-||jajanwin-ms7.com^
 ||jajanwin-ms8.com^
 ||jajanwin-ms9.com^
 ||jala4drj.com^
@@ -3951,9 +3894,7 @@
 ||jemlit.com^
 ||jepangbetx-ers.site^
 ||jerukbet-bestfav.lol^
-||jerukbet-jack.site^
 ||jerukbet-situs.lol^
-||jerukbet-thebest.lol^
 ||jerukbet-thefav.site^
 ||jerukbet-thetop.online^
 ||jet.casino^
@@ -4001,7 +3942,6 @@
 ||jlslots41.com^
 ||jockeypronosticos.com^
 ||jocpacanele.ro^
-||joefortune.zone^
 ||joefortuneonlinepokies.club^
 ||jogabets.co.mz^
 ||joganabet.io^
@@ -4020,17 +3960,11 @@
 ||join567slots3.cc^
 ||join567slots3.com^
 ||jojobet10012.com^
-||jojobet10016.com^
-||jojobet10019.com^
 ||jojobet10021.com^
-||jojobet10024.com^
 ||jojobet10025.com^
 ||jojobet10026.com^
 ||jojobet10027.com^
-||jojobet10030.com^
 ||jojobet10060.com^
-||jojobet10090.com^
-||jojobet10092.com^
 ||jojobet10093.com^
 ||jojobet10121.com^
 ||jojobet10122.com^
@@ -4053,6 +3987,7 @@
 ||jojobet10196.com^
 ||jojobet10197.com^
 ||jojobet10209.com^
+||jojobet11993.com^
 ||jokaclubvip.net^
 ||jokaviproom777.com^
 ||joker.lv^
@@ -4065,15 +4000,12 @@
 ||joocasino.com^
 ||joya.us^
 ||joyalbaslot.one^
-||joycasino.com^
 ||jqkbet.bet^
 ||jqkweb.bet^
 ||jr61vp4.com^
 ||jra.go.jp^
 ||js99xo.com^
 ||ju38ffj3.com^
-||jualtoto-akp.com^
-||jualtoto-balau.com^
 ||jualtoto-bokiasi.com^
 ||jualtoto-have.com^
 ||jualtoto-laicai.com^
@@ -4139,7 +4071,6 @@
 ||jun88wt.com^
 ||jun88zn.com^
 ||juraganbento123.com^
-||justbet.co^
 ||justcasino.com^
 ||jutawanbet-amp189.com^
 ||jvspin.com^
@@ -4195,8 +4126,6 @@
 ||ken.bet^
 ||kenangan889.vip^
 ||kenangan889bio.com^
-||kenangan889naik.com^
-||kenangan889pasti.com^
 ||kenbet.co^
 ||kenogo.com.au^
 ||kessbet.com^
@@ -4223,7 +4152,6 @@
 ||kingdeportes.com^
 ||kingdomcasino8.io^
 ||kingia77.com^
-||kingjohnnie.me^
 ||kingkongpools.com^
 ||kinglaro7.com^
 ||kingmaker-9364.com^
@@ -4268,8 +4196,8 @@
 ||kqkqnavi.com^
 ||krmkn2.com^
 ||kslots8.com^
+||kucingcina.net^
 ||kudoscasino.com^
-||kumamoto-tabeteouen.com^
 ||kungaslottet.se^
 ||kushvsporte.ru^
 ||kuyaking.xyz^
@@ -4351,14 +4279,10 @@
 ||lemon.casino^
 ||lemoncasino.io^
 ||lemoncasino16.io^
-||leograndbet225.com^
-||leograndbet226.com^
-||leograndbet227.com^
 ||leograndbet228.com^
 ||leon-bet-official3.xyz^
 ||leon.bet^
 ||leon.ru^
-||leon196.bet^
 ||leon3908.bet^
 ||leon785.bet^
 ||leonbet-1021.com^
@@ -4395,7 +4319,6 @@
 ||link-totoslot288.xyz^
 ||link-zowin.net^
 ||link1-838win.store^
-||linkbong88moinhat.cool^
 ||liobet.com^
 ||lionexch.io^
 ||lionwin55officialms-id.com^
@@ -4537,7 +4460,6 @@
 ||lovejili21.com^
 ||lqcokgoe.com^
 ||ltccasino.io^
-||lu88.app^
 ||lu88.camp^
 ||lu88.ooo^
 ||luck.com^
@@ -4587,7 +4509,6 @@
 ||luckycrush.com^
 ||luckydaycompetitions.com^
 ||luckydays.ca^
-||luckydays.com^
 ||luckydreams.com^
 ||luckyelfcasino.com^
 ||luckyfish.co.za^
@@ -4600,7 +4521,6 @@
 ||luckyhunter.com^
 ||luckyi.com^
 ||luckylandcasino.com^
-||luckylandslots.com^
 ||luckylegends.com^
 ||luckymister07.com^
 ||luckynuggetcasino.com^
@@ -4616,10 +4536,8 @@
 ||luckyseven.ro^
 ||luckysevenlottery.com^
 ||luckyslots.us^
-||luckyspins.com^
 ||luckyspy.com^
 ||luckyspy2.com^
-||luckyvibe.com^
 ||luckywave.com^
 ||luckywin.com.gh^
 ||luckywins.com^
@@ -4632,12 +4550,9 @@
 ||lumibet.com^
 ||lumicasino.com^
 ||lumocasino.com^
-||lunabet78.net^
 ||lunalandcasino.com^
 ||lunamon.net^
-||lutrija.hr^
 ||lutrija.rs^
-||luwin.com^
 ||luxdrop.com^
 ||luxorslotsfox.com^
 ||luxorslotslogic.com^
@@ -4654,7 +4569,6 @@
 ||lx95p7d.com^
 ||lyllocasino.com^
 ||lynmonkel.com^
-||lz44--lizaro.com^
 ||m-d-0-q.com^
 ||m-forces.com^
 ||m-hubet36.com^
@@ -4684,12 +4598,9 @@
 ||m7m6y7.com^
 ||m7q2vt.com^
 ||m7utvmw6.com^
-||m88-th-casino.cyou^
-||m88-th-casino.lol^
 ||m88.com^
 ||m88347.com^
 ||m88mainvnsite.com^
-||m88sut.com^
 ||m88vlq.com^
 ||m98c2.com^
 ||m9x5r6.com^
@@ -4760,7 +4671,6 @@
 ||masterbets365.net^
 ||masterparley.com^
 ||matchbook.com^
-||mawartotopink.com^
 ||maxa.cz^
 ||maxbet-78.com^
 ||maxbet.ba^
@@ -4801,7 +4711,6 @@
 ||mcw-casino.black^
 ||mcw-casino.dad^
 ||mcw-casino.day^
-||mcw-casino.ltd^
 ||mcw-casino.sale^
 ||mcw-casino.tips^
 ||mcw88vi.club^
@@ -4860,7 +4769,6 @@
 ||melbet-affiliate.com^
 ||melbet-bf.mobi^
 ||melbet-bj1.com^
-||melbet-canada.com^
 ||melbet-cl.com^
 ||melbet-ma.com^
 ||melbet-pe.com^
@@ -4891,7 +4799,6 @@
 ||meridianbet.pe^
 ||meridianbet.rs^
 ||meridianobet.net^
-||meritqueen237.com^
 ||meritqueen291.com^
 ||merkur24.com^
 ||merkurbets.com^
@@ -4987,7 +4894,6 @@
 ||motifbet-pools.xyz^
 ||mountairycasino.com^
 ||mousebin.com^
-||mozzart.com^
 ||mozzartbet.ba^
 ||mozzartbet.co.ke^
 ||mozzartbet.com^
@@ -5075,6 +4981,7 @@
 ||mystakes.fr^
 ||mzansibet.com^
 ||n-5-x-e.com^
+||n-a-3-v.com^
 ||n-d-9-o.com^
 ||n-d-t-8.com^
 ||n-k-5-y.com^
@@ -5096,7 +5003,6 @@
 ||naga88-casino.com^
 ||nagawin-aman.com^
 ||nagawin-pulse.com^
-||nagawin-style.com^
 ||nagawin-terjamin.com^
 ||naijaloaded.com.ng^
 ||nairabet.com^
@@ -5127,7 +5033,6 @@
 ||neo.bet^
 ||neobet.de^
 ||neon-0794.com^
-||neonslots.com^
 ||neospin.com^
 ||nepal-melbet.com^
 ||nervacasinogrid.com^
@@ -5144,7 +5049,6 @@
 ||neugebauer.de^
 ||new-casino-spin.com^
 ||new88.ng^
-||new8844.vip^
 ||newnongamstopcasinosites.org^
 ||newportplay.com^
 ||newsghana.com.gh^
@@ -5198,7 +5102,6 @@
 ||non-gamstop-uk-casino-review.net^
 ||nonnoi168.com^
 ||nonstopbonus.com^
-||noonicbeta.com^
 ||nopeampi.com^
 ||nopein.com^
 ||noppa.com^
@@ -5236,15 +5139,12 @@
 ||nusabet-id.space^
 ||nustargame.com^
 ||nutz.ee^
-||nv.casino^
 ||nv136.casino^
-||nv74.casino^
 ||nv88.net^
 ||nv92x4a.com^
 ||nv9891.com^
 ||nvcasino-media.com^
 ||nvkasino.com^
-||nwrplay.com^
 ||nyecasino.eu^
 ||nyrabets.com^
 ||nyspins.com^
@@ -5321,31 +5221,26 @@
 ||omurakyotei.jp^
 ||onbet.com^
 ||onbet998.com^
-||one-vv0015.com^
 ||one-vv0383.com^
-||one-vv1239.com^
-||one-vv1526.com^
+||one-vv0972.com^
+||one-vv1132.com^
+||one-vv1180.com^
 ||one-vv1757.com^
 ||one-vv1907.com^
 ||one-vv2002.com^
 ||one-vv2729.com^
 ||one-vv2957.com^
-||one-vv3088.com^
 ||one-vv3702.com^
 ||one-vv4369.com^
-||one-vv5140.com^
 ||one-vv5417.com^
 ||one-vv5547.com^
-||one-vv5631.com^
-||one-vv5653.com^
 ||one-vv5745.com^
 ||one-vv5895.com^
 ||one-vv5919.com^
 ||one-vv6178.com^
 ||one-vv6855.com^
-||one-vv6976.com^
 ||one-vv7871.com^
-||one-vv7944.com^
+||one-vv8921.com^
 ||one-win.world^
 ||one88.toys^
 ||onebra.com^
@@ -5355,8 +5250,6 @@
 ||onegameslink.com^
 ||onerush.com^
 ||onewin9.com^
-||online-casino-au.biz^
-||online-casino-aussie.biz^
 ||online-slot-vulcano.co^
 ||online.casinocity.com^
 ||onlinecasino.ac^
@@ -5463,7 +5356,6 @@
 ||papaya.com^
 ||papayagaming.com^
 ||paradise8.com^
-||paragoncasinoresort.com^
 ||paragoncompetitions.co.uk^
 ||pari.ru^
 ||parimatch-hub.bet^
@@ -5528,11 +5420,13 @@
 ||penny-slot-machines.com^
 ||pepeta.com^
 ||peppermillcasino.be^
+||perducolaw.co.uk^
 ||perihoki.vin^
 ||perpa88.com^
 ||pertamaslot-pastihoki.ink^
 ||pesacrash.com^
 ||pesomaxfun.com^
+||pete2dakar.com^
 ||pewe128pt.space^
 ||pferdewetten.de^
 ||pg-play.com^
@@ -5549,12 +5443,10 @@
 ||pgslot-navys.com^
 ||pgslotgacor.com^
 ||pgsoft.com^
-||pgtada.com^
 ||pgvip.cc^
 ||pgvip.com^
 ||pgvip8.com^
 ||pgwin.com^
-||ph-btbbet.com^
 ||ph.casino^
 ||ph11.app^
 ||ph123casino.info^
@@ -5616,13 +5508,10 @@
 ||pip.dk^
 ||pipichay.com^
 ||pisang123vip.com^
-||pisangbet-mbappe.com^
 ||pisangbetdoncic.com^
 ||pisangbethadir.com^
 ||pisangbetindo.com^
 ||pisangbetlulu.com^
-||pisangbetmbappe.com^
-||pisangbetneymar.com^
 ||pisangbetubud.com^
 ||pistolo-6110.com^
 ||pitbet.bet^
@@ -5644,11 +5533,9 @@
 ||planetwin365.it^
 ||planetwin365affiliate.com^
 ||platform-megawin188.top^
-||platincasino.com^
 ||platincasino.es^
 ||platinumplaycasino.com^
 ||platinumreels.com^
-||platinumslots.com^
 ||platipusgaming.com^
 ||play-indslots.com^
 ||play-marathonbet.live^
@@ -5778,12 +5665,9 @@
 ||popslotscasino.com^
 ||porseaslot-1.site^
 ||portbet.com^
-||pos4dtototogel63.com^
-||pos4dtototogel69.com^
 ||pos4dtototogel93.com^
 ||pos4dtototogel94.com^
 ||pos4dtototogel95.com^
-||pos4dtototogel96.com^
 ||pos4dtototogel97.com^
 ||pos4dtototogel98.com^
 ||pos4dtototogel99.com^
@@ -5826,7 +5710,6 @@
 ||prizepicks.com^
 ||pro-penidabet.com^
 ||probobet.com^
-||programminginsider.com^
 ||proleagues365.com^
 ||promosi-vioslot-hari-ini.online^
 ||prophetx.co^
@@ -5896,7 +5779,7 @@
 ||qqqbet.com^
 ||qqslot-180b.com^
 ||quatrocasino.com^
-||queen-casino.com^
+||queenbet-giris.com^
 ||queens77.com.br^
 ||queens777.com^
 ||queensclub.win^
@@ -5936,7 +5819,6 @@
 ||rainbowspins.com^
 ||rainhajogo.vip^
 ||raja-ndxbewokwin.com^
-||raja700aksa.com^
 ||raja700amph.com^
 ||raja700arcade.com^
 ||raja700bh.com^
@@ -5947,10 +5829,8 @@
 ||raja700lagie.com^
 ||raja700les.com^
 ||raja700rakyat.com^
-||raja700universe.com^
 ||rajaabento123.com^
 ||rajabandot-dot.com^
-||rajabandot138.org^
 ||rajabandothoki.com^
 ||rajabandotstar.com^
 ||rajabandotstar1.com^
@@ -5981,7 +5861,6 @@
 ||rakebit.com^
 ||rana247.vip^
 ||rana365.com^
-||rapwin.com^
 ||raspaygana.com.ve^
 ||ratingbet.com^
 ||razed.com^
@@ -5996,7 +5875,6 @@
 ||rebet.app^
 ||red88.ltda^
 ||redcasino.com^
-||redcherry.casino^
 ||reddyanna.pro^
 ||reddygame.com^
 ||reddyplay.com^
@@ -6015,7 +5893,6 @@
 ||refpabmflm.space^
 ||regal33.com^
 ||regalcoins.us^
-||regalrush.com^
 ||regalwins.com^
 ||regencycasino.gr^
 ||reidoslot-sinais.biz^
@@ -6029,12 +5906,7 @@
 ||restbet2027.com^
 ||restbet2028.com^
 ||restbet2030.com^
-||restbet2031.com^
 ||restbet2032.com^
-||restbet2035.com^
-||restbet2041.com^
-||restbet2042.com^
-||restbet2043.com^
 ||restream.genesockezlyfeapy.com^
 ||resultados-de-loteria.com^
 ||resultados-futbol.com^
@@ -6051,7 +5923,6 @@
 ||reybets.com^
 ||reylucky2.com^
 ||richardcasino.com^
-||richardcasino12.com^
 ||riches88.live^
 ||richsweeps.com^
 ||rider111.com^
@@ -6085,7 +5956,6 @@
 ||rollbit.com^
 ||rolletto.com^
 ||rolletto.win^
-||rollinghillscasino.com^
 ||rollingriches.com^
 ||rollxo.com^
 ||romuscasino1.com^
@@ -6112,7 +5982,6 @@
 ||royalcasino.dk^
 ||royalhands.com^
 ||royalpanda.com^
-||royalreels24.com^
 ||royalreels25.com^
 ||royalvegas.ca^
 ||royalvegas.com^
@@ -6176,7 +6045,6 @@
 ||safecasino1.com^
 ||safecasinosnotongamstopuk.net^
 ||safibets.com^
-||sagakingdom.com^
 ||sagame66r.com^
 ||sakatabets.com^
 ||salvobet-aff.com^
@@ -6184,7 +6052,6 @@
 ||sangkar-bet.io^
 ||sankra-a.com^
 ||sankra-i.com^
-||sanuksbotop.com^
 ||saopaulojogo.vip^
 ||saratogacasino.com^
 ||satoshihero.com^
@@ -6347,7 +6214,6 @@
 ||slotostars.com^
 ||slotozen.com^
 ||slotozilla.com^
-||slotrave.com^
 ||slots.lv^
 ||slots33myr.com^
 ||slotsandcasino.ag^
@@ -6383,10 +6249,8 @@
 ||smasha.com^
 ||smashup.com^
 ||smbet.com^
-||smilescasino.com^
 ||smjogo.app^
 ||smoothspins.co.uk^
-||smoovebikelube.com^
 ||sn88j.com^
 ||snabbare.com^
 ||snai.it^
@@ -6472,7 +6336,6 @@
 ||spinjeet365.com^
 ||spinjo.com^
 ||spinky.pl^
-||spinmania.com^
 ||spinmybonus.com^
 ||spinomenal.com^
 ||spinpalace.com^
@@ -6486,7 +6349,6 @@
 ||spinsino.com^
 ||spinsly.com^
 ||spinstag.com^
-||spinsup.com^
 ||spinsx.co^
 ||spinsy-1803.com^
 ||spinsy-8599.com^
@@ -6695,7 +6557,6 @@
 ||stake96.com^
 ||stakemania.com^
 ||stakeru8.com^
-||stakes.com^
 ||staketr.com^
 ||stanleybet.it^
 ||stanleybet.ro^
@@ -6741,12 +6602,10 @@
 ||straya9.net^
 ||strendus.com.mx^
 ||sts.pl^
-||stupidcasino.com^
 ||suerte-casino.com^
 ||sugarsweeps.com^
 ||sukasuka2.online^
 ||sultanbento123.com^
-||sumbertogel-slot.com^
 ||sun.win^
 ||sun22.ag^
 ||sunbet.co.za^
@@ -6758,7 +6617,6 @@
 ||sunriseslots.com^
 ||sunubet.com^
 ||sunwager.com^
-||sunwin.parts^
 ||sunwin.reviews^
 ||suomikasino.com^
 ||supabet1.com^
@@ -6895,7 +6753,6 @@
 ||tele789vin.com^
 ||telecomasia.net^
 ||templeofgames.com^
-||templodeslots.es^
 ||temposlot-amp.work^
 ||tempototo.com^
 ||tennisi.com^
@@ -6912,6 +6769,7 @@
 ||tg7775.com^
 ||tg7776.com^
 ||tgjogos.com^
+||tgyyy777.cc^
 ||th-managment.com^
 ||thatprizeguy.co.uk^
 ||the88.asia^
@@ -6925,6 +6783,7 @@
 ||thelotter.com^
 ||thelotter.mx^
 ||theluckyhills.com^
+||themerescribbler.co.uk^
 ||thenationonlineng.net^
 ||theonline.casino^
 ||theonlinecasino.com^
@@ -6957,11 +6816,6 @@
 ||tipico.at^
 ||tipico.com^
 ||tipico.de^
-||tipobet9909.com^
-||tipobet9913.com^
-||tipobet9915.com^
-||tipobet9917.com^
-||tipobet9919.com^
 ||tipobet9922.com^
 ||tipobet9923.com^
 ||tipobet9924.com^
@@ -7015,7 +6869,6 @@
 ||tombola.it^
 ||tongitsgo.com^
 ||tongkatwin-hit.com^
-||tonybet.ca^
 ||tonybet.com^
 ||tonybet.es^
 ||tonybet.nl^
@@ -7051,7 +6904,6 @@
 ||tototogel.fit^
 ||tototogelbatmantoto.com^
 ||tototogelboba.com^
-||tototogelid.net^
 ||tototogelid.org^
 ||tototogelkientoto.com^
 ||tototogelofficial.net^
@@ -7066,16 +6918,15 @@
 ||tptp3.com^
 ||tr48k1m.com^
 ||tracksino.com^
-||tracyontherocks.com^
 ||trafonline.pl^
 ||traumhausverlosung.de^
 ||travstugan.se^
-||treasureboxbd.net^
 ||treasureisland.com^
 ||trendyzone.xyz^
 ||tribuna.com^
 ||tribuntogel.bet^
 ||tridentecasino.com^
+||triomphe-snat.fr^
 ||triplecaliente.com^
 ||tripledorado.com^
 ||triplefacil.com^
@@ -7140,6 +6991,7 @@
 ||u-w-5-m.com^
 ||u1r6k2.com^
 ||u31.vip^
+||u31u.com^
 ||u48t94.com^
 ||u4f9uv00.com^
 ||u5t5z5.com^
@@ -7184,7 +7036,6 @@
 ||ufabetxx.cc^
 ||ufabetxx.ctmx.live^
 ||ufathai.com^
-||ufawinner1.com^
 ||ufc9au.vip^
 ||ug234baru.club^
 ||ugame.one^
@@ -7258,7 +7109,6 @@
 ||va999.com^
 ||vaadavas4.com^
 ||vadadaq2q.com^
-||vaidebet.com^
 ||valottery.com^
 ||vamos.bet^
 ||vana02.com^
@@ -7288,10 +7138,8 @@
 ||vegasbuilder.com^
 ||vegascasinoonline.eu^
 ||vegasgems.games^
-||vegasmoose.com^
 ||vegasnow.com^
 ||vegasslotsonline.com^
-||vegastars11.com^
 ||vegastars12.com^
 ||vegastars13.com^
 ||vegasway.com^
@@ -7391,14 +7239,12 @@
 ||voy-pimplepg.com^
 ||vp73rm1.com^
 ||vpbet.com^
-||vpbet1.com^
 ||vplus9.com^
 ||vprognoze.ru^
 ||vq150gc.com^
 ||vql2tl.com^
 ||vriendenloterij.nl^
 ||vsadahrej.cz^
-||vsbetm94.com^
 ||vseprosport.ru^
 ||vt443.cc^
 ||vt449.vip^
@@ -7409,14 +7255,12 @@
 ||vua88.fans^
 ||vua88.food^
 ||vua88.mom^
-||vua88.pub^
 ||vulcanrussia-casino.xyz^
 ||vulkanrossia-casino.xyz^
 ||vulslots.xyz^
 ||vvvwin6.com^
 ||vyhraj.cz^
 ||vyhraj.sk^
-||vz99.com^
 ||w1-faucetpg.com^
 ||w1-garagepg.com^
 ||w1-seesawpg.com^
@@ -7481,7 +7325,6 @@
 ||wgh.ag^
 ||whale.io^
 ||whale.us^
-||whalegames.gg^
 ||whamoo.com^
 ||what-on.com^
 ||wheelz.com^
@@ -7552,7 +7395,6 @@
 ||winbet.ro^
 ||winbonanza.com^
 ||winboss.ro^
-||winbra.com^
 ||winbuzz.life^
 ||winbuzz.org^
 ||winbuzz.plus^
@@ -7625,7 +7467,6 @@
 ||winsrush.com^
 ||winstar.com^
 ||winstarexch365.com^
-||wintari.com^
 ||winter-sales-fiiillkart.space^
 ||wintersports-news.com^
 ||wintino3.com^
@@ -7669,6 +7510,7 @@
 ||wowbet-7217.pro^
 ||wowbet11.com^
 ||wowcashout.com^
+||wowcasino.ro^
 ||wowph22.com^
 ||wowpwa.com^
 ||wowvegas.com^
@@ -7716,7 +7558,6 @@
 ||x3bet-d.com^
 ||x4betau.net^
 ||x611.vip^
-||x7casino.com^
 ||x7m4r1.com^
 ||x855.com^
 ||x855bb.com^
@@ -7732,7 +7573,6 @@
 ||xkingbep.com^
 ||xlivebet.com^
 ||xlsxpg.com^
-||xlxwin.com^
 ||xmyea8.com^
 ||xn----7sbkofbbj4akz.xn--80asehdb^
 ||xn----7sbkofbbj4akz.xn--90ae^
@@ -7758,6 +7598,7 @@
 ||y-3-s-b.com^
 ||y-6-s-k.com^
 ||y-f-r-h.com^
+||y-w-1-a.com^
 ||y3rt8p.com^
 ||y6t3g7.com^
 ||y7r5k2.com^
@@ -7799,6 +7640,7 @@
 ||youslot88-kind.xyz^
 ||youwager.lv^
 ||ypby5.com^
+||yryi9.com^
 ||ysense.com^
 ||yu777i.com^
 ||yukongold.casino^
@@ -7836,7 +7678,6 @@
 ||zenandfe.com^
 ||zenit.win^
 ||zenitbet.com^
-||zeroum.bet^
 ||zetspins.com^
 ||zeturf.com^
 ||zeturf.fr^
@@ -7865,9 +7706,9 @@
 ||zoro-tips.com^
 ||zorototo-official1.site^
 ||zorototo-official2.site^
-||zorototo-official4.info^
 ||zorototo-official4.site^
 ||zorototo-official6.site^
+||zorototo-official7.site^
 ||zorototoaa.com^
 ||zorototoag.com^
 ||zorototobagus1.live^
@@ -7875,11 +7716,9 @@
 ||zorototobet.com^
 ||zorototodiskon.com^
 ||zorototoemas.com^
-||zorototoqris.com^
-||zorototosedap.com^
 ||zorototosit.us^
-||zotabet.com^
 ||zplaybet.xyz^
+||zq7.online^
 ||zr04--lizaro.com^
 ||zu38vv34gf.com^
 ||zulacasino.com^
